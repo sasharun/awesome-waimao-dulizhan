@@ -171,6 +171,7 @@
 - [17TRACK](https://www.17track.net/) / [AfterShip](https://www.aftership.com/) / [Shippo](https://goshippo.com/) — 国际物流追踪与打单。
 - [EU VAT OSS / IOSS 官方站](https://vat-one-stop-shop.ec.europa.eu/index_en) — 销往欧盟必备的增值税与小包申报入口。
 - [EU GPSR 产品安全官方指南](https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/general-product-safety_en) — 欧盟通用产品安全法规（EU 2023/988），独立站销欧需在商品页清晰标明制造商、欧代与安全警示。
+- [StorePolicyCheck](https://storepolicycheck.com/zh) — 免授权外部只读排查 Shopify 独立站 Google Merchant Center 虚假陈述、跨页运费退货矛盾与商品图规范。
 
 ## 🕵️ 选品与竞品分析
 
