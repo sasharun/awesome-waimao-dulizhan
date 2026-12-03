@@ -118,7 +118,7 @@
 - [2Checkout / Verifone](https://www.2checkout.com/) — 跨境本地支付覆盖。
 - [Payoneer](https://www.payoneer.com/) — 收款与多币种提现。
 - [Airwallex](https://www.airwallex.com/) — 收单 + 多币种账户。
-- [LLCformation.Now](https://llcformation.now/zh/meiguo-llc-zhuce-feiyong) — 开 Stripe 常需美国 LLC：逐州列出注册费、年费、注册代理与无 SSN 申请 EIN 的首年真实成本。
+- [LLCformation.cc](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong) — 开 Stripe 常需美国 LLC：逐州列出注册费、年费、注册代理与无 SSN 申请 EIN 的首年真实成本。
 
 ## 📦 货源与一件代发(Dropshipping / POD)
 
