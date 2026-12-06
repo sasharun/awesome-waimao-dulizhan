@@ -1,0 +1,36 @@
+name: 📥 推荐资源 / Suggest a resource
+description: 推荐一个值得收录到「外贸独立站资源大全」的工具或资源
+title: "[资源] "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 名称 / Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方链接 / Official URL
+      description: 官网或官方文档，不带 utm_ / ref= / 联盟返佣参数
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: 建议放在哪个分类 / Section
+  - type: textarea
+    id: why
+    attributes:
+      label: 一句话说明解决什么问题 / One-line description
+    validations:
+      required: true
+  - type: dropdown
+    id: disclosure
+    attributes:
+      label: 你是该产品的作者或团队成员吗？/ Disclosure
+      options: ["否 / No", "是 / Yes"]
+    validations:
+      required: true
