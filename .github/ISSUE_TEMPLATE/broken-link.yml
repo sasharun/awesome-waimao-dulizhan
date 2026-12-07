@@ -1,0 +1,18 @@
+name: 🔗 报告死链 / 过时信息 · Report a broken link or outdated info
+description: 链接打不开、跳到别的网站，或者政策 / 价格已经变了
+title: "[死链/过时] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 有问题的链接或条目 / Link or entry
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述 / What's wrong
+      description: 404、跳转到无关网站、产品停服、政策更新……如有新的官方来源请一并附上
+    validations:
+      required: true

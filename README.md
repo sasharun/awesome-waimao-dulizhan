@@ -104,7 +104,7 @@
 - [Dawn](https://themes.shopify.com/themes/dawn/styles/default) — Shopify 官方免费旗舰主题。
 - [Shopify Theme Store](https://themes.shopify.com/) — 官方主题市场。
 - [Debutify](https://debutify.com/) — 转化向 Shopify 主题。
-- [Astra](https://wpastra.com/) / [GeneratePress](https://generatepress.com/) / [Kadence](https://www.kadencewp.com/kadence-theme/) — 高性能 WP 主题。
+- [Astra](https://wpastra.com/) / [GeneratePress](https://generatepress.com/) / [Kadence](https://www.liquidweb.com/software/kadence/theme/) — 高性能 WP 主题。
 - [ThemeForest](https://themeforest.net/) — 付费主题市场（看评分与更新）。
 
 ## 💳 支付与收款
@@ -144,7 +144,7 @@
 - [Ahrefs](https://ahrefs.com/) / [Semrush](https://www.semrush.com/) / [Ubersuggest](https://neilpatel.com/ubersuggest/)
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/)
 - [Rank Math](https://rankmath.com/) / [Yoast](https://yoast.com/wordpress/plugins/seo/)
-- [Surfer SEO](https://surferseo.com/)
+- [Surfer SEO](https://surfer.ai/)
 - 更全 → [awesome-waimao-seo](https://github.com/sasharun/awesome-waimao-seo)
 - 🌟 不收录 / 排名不动可附站发 xqi@live.com
 
@@ -152,7 +152,7 @@
 
 - [Judge.me](https://judge.me/) / [Loox](https://loox.app/) / [Yotpo](https://www.yotpo.com/) — 评论 UGC
 - [Klaviyo](https://www.klaviyo.com/) — 邮件/短信自动化（弃单与复购）
-- [Vitals](https://vitals.app/) / [ReConvert](https://www.reconvert.io/) — CRO / upsell
+- [Vitals](https://vitals.app/) / [ReConvert（现 Upsell.com）](https://upsell.com/) — CRO / upsell
 - [Hotjar](https://www.hotjar.com/) / [VWO](https://vwo.com/) — 行为与实验
 - [Shopify Flow](https://www.shopify.com/flow) — 无代码自动化
 - 🌟 有流量没询盘 → [inquiry checklist](https://github.com/sasharun/dulizhan-inquiry-checklist)
