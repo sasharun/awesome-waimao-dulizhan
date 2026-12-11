@@ -198,7 +198,7 @@
 
 **2026 美欧小包取消免税，独立站还能做吗？** 能，但**低客单价纯直邮铺货基本跑不通了**（规则细节见[上面](#-2026-必看ai-智能体购物与关税合规)）。现在主流是把客单价做高、把 HS Code 与 DDP 关税算进定价/结账、爆款前置到海外仓或走 POD 本地生产；B2B 询盘站走一般贸易批量出货，受小包新政影响小得多。
 
-**AI 购物（ChatGPT / Gemini）怎么接？** 用 Shopify 的：符合条件的店铺**默认已开启** Agentic Storefronts，去后台 `Sales channels > Agentic` 看各 AI 渠道是否开通；不合格多半是 Shopify Catalog 资格不够或 `Settings > Policies` 里的服务条款、隐私政策、退换政策没填全（[官方说明](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts)）。再补一份知识库（退货流程、发货时效），AI 才能替你答客户问题。自建站务必做好 `Product / Offer / FAQ` JSON-LD 结构化数据，并关注 [UCP](https://ucp.dev/) 协议进展。
+**AI 购物（ChatGPT / Gemini）怎么接？** 用 Shopify 的：符合条件的店铺**默认已开启** Agentic Storefronts，去后台 `Sales channels > Agentic` 看各 AI 渠道是否开通；不合格多半是 Shopify Catalog 资格不够或 `Settings > Policies` 里的服务条款、隐私政策、退换政策没填全（[官方说明](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts)）。再补一份知识库（退货流程、发货时效），AI 才能替你答客户问题。自建站务必做好 `Product / Offer / Organization` JSON-LD 结构化数据（FAQ 标记 Google 已于 2026-05 停止展示为富结果，[来源](https://developers.google.com/search/updates)），并关注 [UCP](https://ucp.dev/) 协议进展。
 
 **没流量？** 广告测品 + SEO 打底 + 邮件再营销。
 
