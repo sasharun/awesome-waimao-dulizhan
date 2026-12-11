@@ -129,6 +129,7 @@
 - [Printful](https://www.printful.com/) / [Printify](https://printify.com/) — 按需打印（POD），支持欧美本地生产发货。
 - [Zendrop](https://zendrop.com/) — 自动化 dropshipping 与定制包装。
 - [1688](https://www.1688.com/) — 源头批发（自配头程 + 海外仓代发）。
+- [CNSourceKit](https://cnsourcekit.com/) — Free 1688 landed-cost / FX-spread calculators and sourcing-link tools for independent-site sellers.
 
 ## 📢 广告投放(Google / Meta / TikTok)
 
