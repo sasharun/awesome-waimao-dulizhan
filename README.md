@@ -265,7 +265,7 @@
 
 > 先免费用：[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-dulizhan) · [《外包建站避坑指南》20 页 PDF](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-dulizhan)（不用留资料）
 >
-> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-dulizhan) · 📧 hello@modalcube.com · 💬 微信 gav1nq
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-dulizhan) · 📧 qigaoxin@modalcube.com · 💬 微信 gav1nq
 
 <table align="center">
   <tr>
