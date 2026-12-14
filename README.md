@@ -156,6 +156,7 @@
 - [Hotjar](https://www.hotjar.com/) / [VWO](https://vwo.com/) — 行为与实验
 - [Shopify Flow](https://www.shopify.com/flow) — 无代码自动化
 - 🌟 有流量没询盘 → [inquiry checklist](https://github.com/sasharun/dulizhan-inquiry-checklist)
+- [AI 客服月费计算器（AI ToolsHub）](https://i-toolshub.com/zh/sellers/support-ai) — 按工单量、坐席数和解决率估算 6 种 Shopify AI 客服方案的月账单，免费免登录。
 
 ## 📊 数据分析与用户行为
 
