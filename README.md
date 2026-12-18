@@ -171,6 +171,7 @@
 - [17TRACK](https://www.17track.net/) / [AfterShip](https://www.aftership.com/) / [Shippo](https://goshippo.com/) — 国际物流追踪与打单。
 - [EU VAT OSS / IOSS 官方站](https://vat-one-stop-shop.ec.europa.eu/index_en) — 销往欧盟必备的增值税与小包申报入口。
 - [EU GPSR 产品安全官方指南](https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/general-product-safety_en) — 欧盟通用产品安全法规（EU 2023/988），独立站销欧需在商品页清晰标明制造商、欧代与安全警示。
+- [Shopify XRechnung & ScriptTag Guard](https://github.com/xiaomo945/shopify-xrechnung-scripttag-app) — 开源的 Shopify 德国 B2B 电子发票（XRechnung / EN 16931）生成校验与 2027 年 ScriptTag 废弃脚本只读排查工具（MIT）。
 
 ## 🕵️ 选品与竞品分析
 
