@@ -118,6 +118,7 @@
 - [2Checkout / Verifone](https://www.2checkout.com/) — 跨境本地支付覆盖。
 - [Payoneer](https://www.payoneer.com/) — 收款与多币种提现。
 - [Airwallex](https://www.airwallex.com/) — 收单 + 多币种账户。
+- [Plandalf](https://plandalf.com/) — 在自己的网站上加结账页，支持加购与追加销售，款项直接进入自己的 Stripe 账户。
 
 ## 📦 货源与一件代发(Dropshipping / POD)
 
