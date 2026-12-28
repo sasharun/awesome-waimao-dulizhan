@@ -73,6 +73,7 @@
 - [Universal Commerce Protocol (UCP)](https://ucp.dev/) — 智能体商务开放协议（发现 → 结账标准化），Google、Shopify、Etsy、Walmart、Amazon、Microsoft 等共同制定，支持 MCP / A2A / AP2。
 - [Shopify 关税和进口税指南](https://help.shopify.com/zh-CN/manual/international/duties-and-import-taxes) — 结账代收关税（DDP）、HS Code 与原产地配置官方中文文档。
 - [Avalara 小额免税政策解读](https://www.avalara.com/us/en/blog/de-minimis-exemption-changes-coming.html) — 美国 Section 321 暂停时间线、Entry Type 13 与欧盟 €3 新规速查（2026-11 更新）。
+- [AgentCart](https://github.com/emirflux/agentcart) — 开源零依赖 CLI，检测独立站 JSON-LD、llms.txt 与 UCP 协议可读性。
 
 ---
 
