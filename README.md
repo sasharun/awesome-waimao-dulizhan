@@ -164,6 +164,8 @@
 - [PageSpeed Insights](https://pagespeed.web.dev/) / [GTmetrix](https://gtmetrix.com/)
 - [Google Tag Manager](https://tagmanager.google.com/)
 
+- [Shopify×ERP CSV 对账自检](https://rockengineai.com/zh/tools/reconcile) — 浏览器本地比对订单与库存CSV差异，免费导出明细，另有开源CLI。
+
 ## 🌐 多语言 / 多货币 / 物流与合规
 
 - [Shopify Markets](https://www.shopify.com/markets) / [Markets 帮助文档](https://help.shopify.com/zh-CN/manual/markets) — 多市场定价、语言、货币与关税配置。
